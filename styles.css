@@ -1,0 +1,84 @@
+.container {
+  /* width: ; */
+  margin: 0 auto;
+  padding: 0 20px;
+}
+a {
+  text-decoration: none;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+/* ------------------------------------ element */
+.flex {
+  width: 50px;
+  height: 50px;
+  border: 1px solid blue;
+  border-radius: 5px;
+  background-color: aquamarine;
+  color: red;
+}
+/* ------------------------------------ */
+.flex-box-space-between {
+  margin: 0 auto;
+  width: 300px;
+  display: flex;
+  border: 1px solid black;
+  justify-content: space-between;
+}
+/* ------------------------------------ */
+.flex-one-start {
+  margin: 0 auto;
+  width: 300px;
+  display: flex;
+  border: 1px solid black;
+}
+.flex-box2-one-start {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+/* ------------------------------------ */
+.flex-two-start {
+  margin: 0 auto;
+  width: 300px;
+  display: flex;
+  border: 1px solid black;
+}
+.flex-box-two-start {
+  display: flex;
+}
+.flex-box-two-end {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+/* ------------------------------------ */
+.flex-grow-end {
+  margin: 0 auto;
+  width: 300px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: flex-end;
+}
+.flex-box-grow-end {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ------------------------------------ */
+.flex-grow {
+  margin: 0 auto;
+  width: 300px;
+  display: flex;
+  border: 1px solid black;
+  justify-content: center;
+}
+.flex-box-grow {
+  display: flex;
+  flex-direction: column;
+}
+.flex-element1 {
+  flex-grow: 1;
+}
